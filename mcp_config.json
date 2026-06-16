@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+        "google-dev": {
+            "serverUrl": "https://developers.google.com/mcp"
+        }
+    }
+}
